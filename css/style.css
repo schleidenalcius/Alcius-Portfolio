@@ -31,15 +31,15 @@ header{
   justify-content: space-between;
 }
 #WhoAmI{
-  margin-top: 4%;
   width: 200px;
   margin-left: auto;
   margin-right: auto;
 }
 #carteQuiSuisJe{
   display: flex;
-  flex-direction: column;
+  margin-top: 5%;
   align-items: center;
+  gap: 200px;
 }
 .enTete{
   display: flex;
@@ -120,34 +120,23 @@ p{
   align-items: center;
 }
 .lesSites{
-  display: grid;
- margin-left: auto;
- margin-right: auto;
-   grid-template-areas: 
-    "Site1 Site2"
-    "Site3 Site4";
+  display: flex;
+  margin-top:5%;
+  justify-content: space-evenly;
 }
-.containerInformatiqueRealisation div.Qui{
+/* .containerInformatiqueRealisation div.Qui{
   grid-area: Qui;
-}
-.Qui img{
+} */
+
+#photoDeProfil{
+  width: 330px;
   border-radius: 10px;
 }
-.containerInformatiqueRealisation div.Site1{
-  grid-area: Site1;
-}
-.containerInformatiqueRealisation div.Site2{
-  grid-area: Site2;
-}
+
 .containerInformatiqueRealisation h3{
   padding: 3%;
 }
-.containerInformatiqueRealisation div.Site3{
-  grid-area: Site3;
-}
-.containerInformatiqueRealisation div.Site4{
-  grid-area: Site4;
-}
+
 .carteRealisation{
   display: flex;
   flex-direction: column;
@@ -251,6 +240,9 @@ footer{
 .objectifRate{
   color: var(--rouge-Rate);
 }
+.objectifPReussi{
+  color: var(--bleue-ciel-fonce);
+}
 /*Media Queries pour toutes les pages*/
 @media(max-width:800px){
   body{
@@ -274,6 +266,10 @@ footer{
   .carteSectionMath{
     width: 315px;
     height: 275px;
+  }
+  #carteQuiSuisJe{
+    flex-direction: column;
+    gap:50px;
   }
   #barDeMenu{
     display: flex;
