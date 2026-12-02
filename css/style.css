@@ -223,10 +223,15 @@ img{
   filter: drop-shadow(5px 5px 10px var(--bleue-sombre));
   transform: scale(1.45);
 }
+
+.divContact p, .divContact h2{
+  text-align: left;
+  margin-left: 20px;
+}
 footer{
   display: flex;
   background-color: var(--bleue-ciel-fonce);
-  justify-content: space-evenly;
+  justify-content: space-between;
   position: fixed;
   bottom:0;
   width: 100vw;
@@ -236,6 +241,9 @@ footer{
 .objectifs-Journal{
   display: flex;
   justify-content: center;
+}
+.dernierObjectifPage{
+  margin-bottom: 10%;
 }
 .objectifRate{
   color: var(--rouge-Rate);
